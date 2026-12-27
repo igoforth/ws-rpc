@@ -305,9 +305,9 @@ Real WebSocket RPC round-trip benchmarks (GitHub Actions runner, Node.js 22):
 **Throughput (ops/sec):**
 | Payload | JSON | MessagePack | CBOR | Fastest |
 |---------|------|-------------|------|---------|
-| Small | 14055 | 11367 | 9320 | JSON |
-| Medium | 5246 | 3019 | 4755 | JSON |
-| Large | 1426 | 551 | 1202 | JSON |
+| Small | 41346 | 28670 | 24257 | JSON |
+| Medium | 11246 | 5490 | 10117 | JSON |
+| Large | 2502 | 844 | 2050 | JSON |
 
 > Benchmarks run automatically via GitHub Actions. Results may vary based on runner load.
 > Run locally with `pnpm bench` for your environment.
